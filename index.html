@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar" id="top">
+    <nav class="nav">
+      <a class="brand" href="#top">
+        <span class="dot"></span>
+        Siddharth Zalake
+      </a>
+
+      <button class="theme-toggle" id="themeBtn" aria-label="Toggle Theme">
+        <span id="themeIcon">🌙</span>
+      </button>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open Menu">
+        ☰
+      </button>
+
+      <ul class="navlinks" id="navLinks">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Intro -->
+    <section class="intro">
+      <div class="intro-left">
+        <h1 class="headline">
+          Building clean websites with<br/>
+          <span class="accent">good UI</span> and <span class="accent2">smooth UX</span>.
+        </h1>
+
+        <p class="role">
+          <span id="typingText"></span><span class="cursor">|</span>
+        </p>
+
+        <p class="desc">
+          I am a full learner who enjoys making websites.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn secondary" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="intro-right">
+        <div class="mini-profile">
+          <div class="pic">
+            <img src="./Image/profile.jpeg" alt="Siddharth Zalake Photo" />
+          </div>
+
+          <div class="mini-text">
+            <h3>Siddharth Zalake</h3>
+            <p>Full Stack Developer</p>
+          </div>
+
+          <div class="mini-line"></div>
+
+          <div class="mini-stats">
+            <div class="mini-stat">
+              <p class="big">4+</p>
+              <p class="small">Projects</p>
+            </div>
+           
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section-title">
+        <h2>About Me</h2>
+        <p>A small introduction about me and my skills.</p>
+      </div>
+
+      <div class="split">
+        <div class="box">
+          <h3>Introduction</h3>
+          <p>
+            Hi! I’m a student and full stack developer. I enjoy creating clean websites with proper design.
+          </p>
+        </div>
+
+        <div class="box">
+          <h3>Skills</h3>
+          <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Reactjs</span>
+            <span>MongoDB</span>
+            <span>NodeJs</span>
+            <span>Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section-title">
+        <h2>Projects</h2>
+        <p>Some projects I worked on.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <div class="project-top">
+            <h3>SaveMe</h3>
+            <span class="tag">Frontend</span>
+          </div>
+          <p>
+            A Frontend website that shows information about rare animals.
+          </p>
+          <div class="project-actions">
+            <a href="https://github.com/siddharthzalake/SaveMe-Project" target="_blank">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-top">
+            <h3>Groccery Delivery Website</h3>
+            <span class="tag">Full Stack</span>
+          </div>
+          <p>
+            Built Full Stack Groccery Delivery Website.
+          </p>
+          <div class="project-actions">
+            <a href="https://github.com/siddharthzalake/Groccery_Delivery_Website" target="_blank">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="section-title">
+        <h2>Achievements</h2>
+        <p>My learning milestones and highlights.</p>
+      </div>
+
+      <div class="achievement-list">
+        <div class="ach">
+          <div class="ach-num">01</div>
+          <div class="ach-body">
+            <h3>Completed Full Stack Projects</h3>
+            <p>
+              Built multiple Full Stack projects using MERN with clean design.
+            </p>
+          </div>
+        </div>
+
+        <div class="ach">
+          <div class="ach-num">02</div>
+          <div class="ach-body">
+            <h3>Winner in coding competition</h3>
+            <p>
+              Won a coding competition by solving problems efficiently.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section-title">
+        <h2>Contact Me</h2>
+        <p>You can directly contact me using email or social links.</p>
+      </div>
+
+      <div class="contact-simple">
+        <div class="linkbox">
+          <p class="label">Email</p>
+          <p class="value">
+            <a href="mailto:zalakesiddharth@gmail.com">zalakesiddharth@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="linkbox">
+          <p class="label">Social</p>
+          <div class="social">
+            <a href="http://www.linkedin.com/in/siddharthzalake" target="_blank">LinkedIn</a>
+            <a href="https://github.com/siddharthzalake" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Siddharth Zalake • Made with HTML, CSS & JS</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
